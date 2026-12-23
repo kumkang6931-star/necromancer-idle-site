@@ -13,3 +13,8 @@ h2{font-size:20px;margin:36px 0 8px;color:var(--gold)}
 .card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px 24px;margin:16px 0}
 ul{padding-left:20px}
 footer{text-align:center;color:var(--dim);font-size:13px;padding:24px;border-top:1px solid var(--line)}
+.btn{display:inline-block;margin:8px 0 12px;padding:14px 28px;border-radius:12px;background:linear-gradient(135deg,#7b56f0,#9d7bff);color:#fff;font-weight:700;font-size:17px;text-decoration:none;box-shadow:0 6px 20px rgba(125,86,240,.35)}
+.btn:hover{filter:brightness(1.1)}
+.dl{border-color:#4a3a73}
+ol{padding-left:20px}
+.dim{color:var(--dim);font-size:14px}
